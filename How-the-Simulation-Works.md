@@ -7,3 +7,6 @@ In order to see what is reachable and what is not reachable by an ambulance in 5
 
 Here's a flowchart of the program:
 
+<img src="Flowcharts/download_data.png" alt="Download Data Flowchart" width="700"/>
+
+If you look inside of [the raw data folder](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/RawData), all the files are named in the format \[police station number\].json. Inside of [station_coordinates.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/station_coordinates.cpp), there is an array of all the police station coordinates. The indexes of the police stations correspond to the filenames in the raw data folder. So the first police station's isochrone would be inside 0.json, the second police station's isochrone would be inside 1.json, and so on.
