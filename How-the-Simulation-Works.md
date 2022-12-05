@@ -18,4 +18,4 @@ If you want to look at the code, the main function for this program is [here.](h
 # Calculate Coverage
 Here's a very high-level flowchart of this program:
 
-<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/Flowcharts/calculate_coverage.png" alt="Calculate Coverage Flowchart" width="700"/>
+<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/Flowcharts/calculate_coverage.png" alt="Calculate Coverage Flowchart" width="600"/>
