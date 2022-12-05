@@ -19,3 +19,8 @@ If you want to look at the code, the main function for this program is [here.](h
 Here's a very high-level flowchart of this program:
 
 <img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/Flowcharts/calculate_coverage.png" alt="Calculate Coverage Flowchart" width="600"/>
+
+Let's go through all the processes one by one.
+1. extractPolyons: extracts the polygons from (the RawData folder)[https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/RawData] and stores them in an array.
+2. (removeConcaveCorners)[]: removes the inside corners from all the polygons. Normally I wouldn't write more about this algorithm, but I came up with it myself and I can't find it anywhere else on the internet so you can click (here)[] to learn how it works.
+3. fillPointMap: creates a 2d array of 8-bit unsigned integers. These integers represent points across Indiana spaced MILES_BETWEEN_POINTS miles apart. Initi
