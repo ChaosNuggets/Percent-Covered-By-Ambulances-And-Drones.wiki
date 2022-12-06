@@ -56,9 +56,9 @@ If you want to look at the code, the main function for this program is [here](ht
 
 # Algorithms
 This section covers 3 algorithms:
-* [remove concave corners](#remove-concave-corners)
-* [change ambulance points]()
-* [change drone points]()
+* [Remove Concave Corners](#remove-concave-corners)
+* [Change Ambulance Points]()
+* [Change Drone Points]()
 
 
 ## Remove Concave Corners
