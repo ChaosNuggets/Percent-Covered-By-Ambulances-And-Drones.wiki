@@ -6,7 +6,7 @@ The simulation is split into 2 programs: [Download Data](#download-data) and [Ca
 
 
 ## Download Data
-In order to see what is reachable and what is not reachable by an ambulance in 5 minutes, we use the [Mapbox Isochrone API](https://docs.mapbox.com/api/navigation/isochrone/). This API takes in a starting point and a driving time and returns a polygon that encloses the region that is reachable within the given driving time. In the simulation, we use 567 police stations across Indiana as the starting points, and 5 minutes for the driving time. In order to download the data, we use [libcurl](https://curl.se/libcurl/c/).
+In order to see what is reachable and what is not reachable by an ambulance in 5 minutes, we use the [Mapbox Isochrone API](https://docs.mapbox.com/api/navigation/isochrone/). This API takes in a starting point and a driving time and returns a polygon that encloses the region that is reachable within the given driving time. In the simulation, we use 567 police stations across Indiana as the starting points, and 5 minutes for the driving time. We got the police station coordinates from [this website,](https://koordinates.com/layer/108466-indiana-police-stations/data/) and use [this google sheets plugin](https://workspace.google.com/marketplace/app/geocode_by_awesome_table/904124517349) to convert the addresses we get from the website to coordinates. In order to download the data, we use [libcurl](https://curl.se/libcurl/c/).
 
 Here's a flowchart of the program:
 
