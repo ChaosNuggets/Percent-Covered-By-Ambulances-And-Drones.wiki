@@ -16,6 +16,8 @@ If you want to look at the code, the main function for this program is [here.](h
 
 
 # Calculate Coverage
+This program uses the data that we got from the download data program to calculate the percent of land covered by ambulances and drones in 5 minutes. We test various different speeds of drones, starting from 0 mph and incrementing by 5 mph until we hit 200 mph.
+
 Here's a very high-level flowchart of this program:
 
 <img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/Flowcharts/calculate_coverage.png" alt="Calculate Coverage Flowchart" width="600"/>
@@ -36,3 +38,10 @@ Let's go through all the processes one by one.
 
 
 # Clean Isochrones
+This program removes the concave corners from the isochrones in [the RawData folder](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/RawData) and then outputs the new isochrone to [the ConvexIsochrones folder.](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/ConvexIsochrones)
+
+Here's a flowchart of this program:
+
+<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/Flowcharts/clean_isochrones.png" alt="Clean Isochrones Flowchart" width="700"/>
+
+If you want to know how the removeConcaveCorners algorithm works, click [here.]()
