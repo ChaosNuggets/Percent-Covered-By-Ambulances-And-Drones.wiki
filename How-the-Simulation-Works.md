@@ -62,3 +62,8 @@ This section covers the algorithms we used for [removing the concave corners,](#
 This program removes all the inside corners from a polygon. So it will transform the polygon like so:
 
 <img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/polygon.gif" alt="Remove Concave Corners Polygon Animation" width="400"/>
+
+Here's a flowchart of this algorithm:
+
+
+<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/Flowcharts/remove_concave_corners.png" alt="Remove Concave Corners Flowchart" width="700"/>
