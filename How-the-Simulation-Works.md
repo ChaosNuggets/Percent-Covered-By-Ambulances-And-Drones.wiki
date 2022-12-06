@@ -27,7 +27,7 @@ Here's a very high-level flowchart of this program:
 
 Let's go through all the processes one by one.
 1. extractPolygons: extracts the polygons from [the RawData folder](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/RawData) and stores them in an array.
-2. [removeConcaveCorners:](#remove-concave-corners) removes the inside corners from all the polygons. If you're wondering why we even bother doing this, read [this.]() Normally we wouldn't write more about this algorithm, but we came up with it ourselves and we can't find any other algorithms about this on the internet so you can click [here](#remove-concave-corners) to learn how it works.
+2. [removeConcaveCorners:](#remove-concave-corners) removes the inside corners from all the polygons. If you're wondering why we even bother doing this, read [this.](#why-do-we-even-do-this-in-the-first-place?) Normally we wouldn't write more about this algorithm, but we came up with it ourselves and we can't find any other algorithms about this on the internet so you can click [here](#remove-concave-corners) to learn how it works.
 3. fillPointMap: creates a 2d array of 8-bit unsigned integers. These integers represent points across Indiana which are evenly spaced MILES_BETWEEN_POINTS (defined in [constants.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/constants.cpp)) miles apart. All the points outside the Indiana border are set to OUTSIDE (defined in [point_map.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/point_map.cpp)) and all the points inside the Indiana border are set to NOT_COVERED (defined in [point_map.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/point_map.cpp)). To determine which points are inside the border and which points are outside, we use [this algorithm.](https://www.geeksforgeeks.org/how-to-check-if-a-given-point-lies-inside-a-polygon/) (Beware as the code on this site is incorrect; the onLine function has some incorrect operators. A correct version of the code can be found [here.](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/check_if_inside.cpp))
 4. [changeAmbulancePoints:]() changes all the points the ambulances can reach in 5 minutes to COVERED_BY_AMBULANCE (defined in [point_map.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/point_map.cpp)). For more information on how this function works click [here.]()
 5. drone speed = 0 mph: Set the first drone speed to 0 mph.
@@ -48,7 +48,7 @@ Here's a flowchart of this program:
 
 <img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/Flowcharts/clean_isochrones.png" alt="Clean Isochrones Flowchart" width="400"/>
 
-If you want to know how the removeConcaveCorners algorithm works, click [here.](#remove-concave-corners) If you're wondering why we even bother doing this, read [this.]()
+If you want to know how the removeConcaveCorners algorithm works, click [here.](#remove-concave-corners) If you're wondering why we even bother doing this, read [this.](#why-do-we-even-do-this-in-the-first-place?)
 
 If you want to look at the code, the main function for this program is [here.](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/clean_isochrones.cpp)
 
@@ -71,3 +71,5 @@ Polygons in this code are stored as an array of points, each point corresponding
 Here's a flowchart of this algorithm:
 
 <img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/Flowcharts/remove_concave_corners.png" alt="Remove Concave Corners Flowchart" width="700"/>
+
+### Why do we even do this in the first place?
