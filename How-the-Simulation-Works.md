@@ -1,4 +1,4 @@
-The simulation is split into 2 programs: [Download Data](#download-data) and [Calculate Coverage](#calculate-coverage). There is a third program called [Clean Isochrones]() which is not used in the simulation but is instead used for displaying some polygons for presentation purposes.
+The simulation is split into 2 programs: [Download Data](#download-data) and [Calculate Coverage](#calculate-coverage). There is a third program called [Clean Isochrones](#clean-isochrones) which is not used in the simulation but is instead used for displaying some polygons for presentation purposes.
 
 
 
@@ -32,3 +32,7 @@ Let's go through all the processes one by one.
 9. printCoverage: prints the percent covered
 10. savePoints: saves each coordinate in the point map to a csv file in [the Points folder.](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/Points) The name of each file is just the current drone speed we are testing in mph.
 11. drone speed += 5 mph: increments the drone speed by 5 mph.
+
+
+
+# Clean Isochrones
