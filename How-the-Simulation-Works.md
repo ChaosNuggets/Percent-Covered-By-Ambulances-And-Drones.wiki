@@ -73,4 +73,4 @@ Here's a flowchart of this algorithm:
 <img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/Flowcharts/remove_concave_corners.png" alt="Remove Concave Corners Flowchart" width="700"/>
 
 ### Why do we even do this in the first place?
-If you take a look at some of the isochrones in [the RawData folder](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/RawData),
+If you take a look at some of the isochrones in [the RawData folder](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/RawData), you will see that the isochrone is super tight around roads. So if we are testing a point that is slightly off of the road, it might not be counted as being covered even though it should. This algorithm to remove all the inside corners from a polygon is a quick and dirty way of solving this problem. Better ways to solve this problem are listed [here](), however, they are a lot more difficult to code.
