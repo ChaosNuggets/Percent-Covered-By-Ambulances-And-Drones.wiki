@@ -55,7 +55,10 @@ If you want to look at the code, the main function for this program is [here.](h
 
 
 # Algorithms
-This section covers the algorithms we used for [removing the concave corners,](#remove-concave-corners) [calculating the points reachable by ambulances,]() and [calculating the points reachable by drones.]()
+This section covers 3 algorithms:
+* [remove concave corners](#remove-concave-corners)
+* [change ambulance points]()
+* [change drone points]()
 
 
 ## Remove Concave Corners
