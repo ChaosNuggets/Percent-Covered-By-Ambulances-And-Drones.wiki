@@ -42,6 +42,6 @@ This program removes the concave corners from the isochrones in [the RawData fol
 
 Here's a flowchart of this program:
 
-<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/Flowcharts/clean_isochrones.png" alt="Clean Isochrones Flowchart" width="700"/>
+<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/Flowcharts/clean_isochrones.png" alt="Clean Isochrones Flowchart" width="500"/>
 
 If you want to know how the removeConcaveCorners algorithm works, click [here.]()
