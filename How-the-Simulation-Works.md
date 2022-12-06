@@ -1,8 +1,9 @@
 For an overview of the simulation works, check out the [programs section.](#programs) If you want to know how some of the specific algorithms in the programs work, check out the [algorithms section.](#algorithms)
 
+
+
 # Programs
 The simulation is split into 2 programs: [Download Data](#download-data) and [Calculate Coverage](#calculate-coverage). There is a third program called [Clean Isochrones](#clean-isochrones) which is not used in the simulation but is instead used for displaying some polygons for presentation purposes.
-
 
 
 ## Download Data
@@ -15,7 +16,6 @@ Here's a flowchart of the program:
 If you look inside of [the raw data folder](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/RawData), all the files are named in the format \[police station number\].json. Inside of [station_coordinates.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/station_coordinates.cpp), there is an array of all the police station coordinates. The indexes of the police stations correspond to the filenames in the raw data folder. So the first police station's isochrone would be inside 0.json, the second police station's isochrone would be inside 1.json, and so on.
 
 If you want to look at the code, the main function for this program is [here.](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/download_data.cpp)
-
 
 
 ## Calculate Coverage
@@ -37,7 +37,6 @@ Let's go through all the processes one by one.
 9. printCoverage: prints the percent covered
 10. savePoints: saves each coordinate in the point map to a csv file in [the Points folder.](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/Points) The name of each file is just the current drone speed we are testing in mph.
 11. drone speed += 5 mph: increments the drone speed by 5 mph.
-
 
 
 ## Clean Isochrones
