@@ -62,11 +62,12 @@ This section covers 3 algorithms:
 
 
 ## Remove Concave Corners
-This program removes all the inside corners from a polygon. So it will transform the polygon like so:
+This algorithm removes all the inside corners from a polygon. So it will transform the polygon like so:
 
 <img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/polygon.gif" alt="Remove Concave Corners Polygon Animation" width="400"/>
 
-Here's a flowchart of this algorithm:
+Polygons in this code are stored as an array of points, each point corresponding to a corner of the polygon. If we want to find the direction of these points (clockwise or counterclockwise), we can use [this formula.](https://stackoverflow.com/questions/1165647/how-to-determine-if-a-list-of-polygon-points-are-in-clockwise-order) If we want to find the direction of 3 points, we can use [this code.](https://www.geeksforgeeks.org/orientation-3-ordered-points/) (note that the explanation on this website is wrong, the code is actually using the cross product to determine the orientation) In a convex polygon (no inside corners), the direction of all 3 consecutive points is going to be the same as the direction of the polygon. Thus, if we remove all the points that are causing the 3 consecutive points' directions to be the opposite of the direction of the polygon, we will get a convex polygon.
 
+Here's a flowchart of this algorithm:
 
 <img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/Flowcharts/remove_concave_corners.png" alt="Remove Concave Corners Flowchart" width="700"/>
