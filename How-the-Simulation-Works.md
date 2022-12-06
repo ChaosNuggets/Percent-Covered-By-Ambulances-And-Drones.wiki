@@ -1,3 +1,5 @@
+For an overview of the simulation works, check out the [programs section.](#programs) If you want to know how some of the specific algorithms in the programs work, check out the [algorithms section.](#algorithms)
+
 # Programs
 The simulation is split into 2 programs: [Download Data](#download-data) and [Calculate Coverage](#calculate-coverage). There is a third program called [Clean Isochrones](#clean-isochrones) which is not used in the simulation but is instead used for displaying some polygons for presentation purposes.
 
