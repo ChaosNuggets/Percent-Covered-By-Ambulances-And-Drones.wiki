@@ -11,7 +11,7 @@ In order to see what is reachable and what is not reachable by an ambulance in 5
 
 Here's a flowchart of the program:
 
-<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/Flowcharts/download_data.png" alt="Download Data Flowchart" width="600"/>
+<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/Flowcharts/download_data.png" alt="Download Data Flowchart" width="600"/>
 
 If you look inside of [the raw data folder](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/RawData), all the files are named in the format \[police station number\].json. Inside of [station_coordinates.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/station_coordinates.cpp), there is an array of all the police station coordinates. The indexes of the police stations correspond to the filenames in the raw data folder. So the first police station's isochrone would be inside 0.json, the second police station's isochrone would be inside 1.json, and so on.
 
@@ -23,11 +23,11 @@ This program uses the data that we got from the download data program to calcula
 
 Here's a very high-level flowchart of this program:
 
-<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/Flowcharts/calculate_coverage.png" alt="Calculate Coverage Flowchart" width="600"/>
+<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/Flowcharts/calculate_coverage.png" alt="Calculate Coverage Flowchart" width="600"/>
 
 Let's go through all the processes one by one.
 1. extractPolygons: extracts the polygons from [the RawData folder](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/RawData) and stores them in an array.
-2. [removeConcaveCorners:](#remove-concave-corners) removes the inside corners from all the polygons. Normally we wouldn't write more about this algorithm, but we came up with it ourselves and we can't find any other algorithms about this on the internet so you can click [here](#remove-concave-corners) to learn how it works.
+2. [removeConcaveCorners:](#remove-concave-corners) removes the inside corners from all the polygons. If you're wondering why we even bother doing this, read [this.]() Normally we wouldn't write more about this algorithm, but we came up with it ourselves and we can't find any other algorithms about this on the internet so you can click [here](#remove-concave-corners) to learn how it works.
 3. fillPointMap: creates a 2d array of 8-bit unsigned integers. These integers represent points across Indiana which are evenly spaced MILES_BETWEEN_POINTS (defined in [constants.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/constants.cpp)) miles apart. All the points outside the Indiana border are set to OUTSIDE (defined in [point_map.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/point_map.cpp)) and all the points inside the Indiana border are set to NOT_COVERED (defined in [point_map.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/point_map.cpp)). To determine which points are inside the border and which points are outside, we use [this algorithm.](https://www.geeksforgeeks.org/how-to-check-if-a-given-point-lies-inside-a-polygon/) (Beware as the code on this site is incorrect; the onLine function has some incorrect operators. A correct version of the code can be found [here.](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/check_if_inside.cpp))
 4. [changeAmbulancePoints:]() changes all the points the ambulances can reach in 5 minutes to COVERED_BY_AMBULANCE (defined in [point_map.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/point_map.cpp)). For more information on how this function works click [here.]()
 5. drone speed = 0 mph: Set the first drone speed to 0 mph.
@@ -46,9 +46,9 @@ This program removes the concave corners from the isochrones in [the RawData fol
 
 Here's a flowchart of this program:
 
-<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/Flowcharts/clean_isochrones.png" alt="Clean Isochrones Flowchart" width="400"/>
+<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/Flowcharts/clean_isochrones.png" alt="Clean Isochrones Flowchart" width="400"/>
 
-If you want to know how the removeConcaveCorners algorithm works, click [here.](#remove-concave-corners)
+If you want to know how the removeConcaveCorners algorithm works, click [here.](#remove-concave-corners) If you're wondering why we even bother doing this, read [this.]()
 
 If you want to look at the code, the main function for this program is [here.](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/clean_isochrones.cpp)
 
@@ -59,3 +59,6 @@ This section covers the algorithms we used for [removing the concave corners,](#
 
 
 ## Remove Concave Corners
+<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/polygon.gif" alt="Remove Concave Corners Polygon Animation" width="400"/>
+
+This program removes all the inside corners from a polygon. So for example, it will turn this polygon
