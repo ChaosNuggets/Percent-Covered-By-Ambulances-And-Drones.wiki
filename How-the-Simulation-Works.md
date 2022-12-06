@@ -1,8 +1,9 @@
+# Programs
 The simulation is split into 2 programs: [Download Data](#download-data) and [Calculate Coverage](#calculate-coverage). There is a third program called [Clean Isochrones](#clean-isochrones) which is not used in the simulation but is instead used for displaying some polygons for presentation purposes.
 
 
 
-# Download Data
+## Download Data
 In order to see what is reachable and what is not reachable by an ambulance in 5 minutes, we use the [Mapbox Isochrone API](https://docs.mapbox.com/api/navigation/isochrone/). This API takes in a starting point and a driving time and returns a polygon that encloses the region that is reachable within the given driving time. In the simulation, we use 567 police stations across Indiana as the starting points, and 5 minutes for the driving time. In order to download the data, we use [libcurl](https://curl.se/libcurl/c/).
 
 Here's a flowchart of the program:
@@ -15,7 +16,7 @@ If you want to look at the code, the main function for this program is [here.](h
 
 
 
-# Calculate Coverage
+## Calculate Coverage
 This program uses the data that we got from the download data program to calculate the percent of land covered by ambulances and drones in 5 minutes. We test various different speeds of drones, starting from 0 mph and incrementing by 5 mph until we hit 200 mph.
 
 Here's a very high-level flowchart of this program:
@@ -37,7 +38,7 @@ Let's go through all the processes one by one.
 
 
 
-# Clean Isochrones
+## Clean Isochrones
 This program removes the concave corners from the isochrones in [the RawData folder](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/RawData) and then outputs the new isochrone to [the ConvexIsochrones folder.](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/ConvexIsochrones)
 
 Here's a flowchart of this program:
