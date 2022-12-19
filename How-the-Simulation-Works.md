@@ -55,10 +55,11 @@ If you want to look at the code, the main function for this program is [here](ht
 
 
 # Algorithms
-This section covers 3 algorithms:
+This section covers 4 algorithms:
 * [Remove Concave Corners](#remove-concave-corners)
 * [Change Ambulance Points](#change-ambulance-points)
 * [Change Drone Points]()
+* [Optimizing the Code: Creating a Bounding Box](#optimizing-the-code:-creating-a-bounding-box)
 
 
 ## Remove Concave Corners
@@ -81,11 +82,19 @@ If you want to look at the code, look for the removeConcaveCorners function insi
 ## Change Ambulance Points
 This function tests each point in the point map to see if an ambulance can reach it within 5 minutes. It does this by testing if each point is inside of any of our convex isochrones (for more information about the convex isochrones read [here](#remove-concave-corners)). To determine which points are inside the isochrones and which points are not, we use [this algorithm](https://www.geeksforgeeks.org/how-to-check-if-a-given-point-lies-inside-a-polygon/). (Beware as the code on this site is incorrect; the onLine function has some incorrect operators. A correct version of the code can be found [here](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/check_if_inside.cpp).)
 
-Now when you have over half a million points in your point map, testing all of them to see if they are inside of each of the 500+ isochrones is going to be over 250 million tests. This is not feasible, so we have to do some optimizations.
+Now when you have over half a million points in your point map, testing all of them to see if they are inside of each of the 500+ isochrones is going to be over 250 million tests. This is not feasible, so we have to do some optimizations in the form of creating a bounding box. You can read about that [here](#optimizing-the-code:-creating-a-bounding-box).
 
-### Optimizing the Code: Creating a Bounding Box
+Here's a flowchart of this algorithm:
+
+<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/Flowcharts/change_ambulance_points.png" alt="Change Ambulance Points Flowchart" width="600"/>
+
+If you want to look at the code, look for the changeAmbulancePoints function inside of [calculate_coverage.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/calculate_coverage.cpp).
+
+
+## Optimizing the Code: Creating a Bounding Box
 Think about this: if a point is 100 miles away from a police station there is no reason to test if an ambulance or drone can reach it within 5 minutes. So if we test all the points in the point map for every police station we are making a lot of unnecessary calculations.
 
 The solution? Create a bounding box around our police station of reasonable size and only test the points inside of the bounding box. As opposed to a polygon, testing which points are inside of a box is easy since our point map is a 2D array. All we need to do is calculate the indexes of the leftmost side of the box, the rightmost side of the box, the highest side, and the lowest side. Then we can use two for loops to iterate from top to bottom, and left to right.
 
 To get the size of the bounding box, we calculate how far an ambulance or drone can travel if it's going in a straight line, at max speed, for 5 minutes. I set the max ambulance speed to 70mph since the highest speed limit in Indiana is 70mph. The max drone speed is just the same as the speed of which we are currently testing. Let's say that the distance turns out to be 5 miles. Then we know that the bounding box should be of size 10 miles by 10 miles, with the police station being in the center of the box. This is because 5 miles is kind of our box "radius", and to get its "diameter", we have to double it.
+
