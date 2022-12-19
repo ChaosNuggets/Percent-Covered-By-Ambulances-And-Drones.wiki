@@ -29,7 +29,7 @@ Let's go through all the processes one by one.
 1. extractPolygons: extracts the polygons from [the RawData folder](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/RawData) and stores them in an array.
 2. [removeConcaveCorners](#remove-concave-corners): removes the inside corners from all the polygons. If you're wondering why we even bother doing this, read [this](#why-do-we-even-do-this-in-the-first-place). Normally we wouldn't write more about this algorithm, but we came up with it ourselves and we can't find any other algorithms about this on the internet so you can click [here](#remove-concave-corners) to learn how it works.
 3. fillPointMap: creates a 2d array of 8-bit unsigned integers. These integers represent points across Indiana which are evenly spaced MILES_BETWEEN_POINTS (defined in [constants.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/constants.cpp)) miles apart. All the points outside the Indiana border are set to OUTSIDE (defined in [point_map.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/point_map.cpp)) and all the points inside the Indiana border are set to NOT_COVERED (defined in [point_map.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/point_map.cpp)). To determine which points are inside the border and which points are outside, we use [this algorithm](https://www.geeksforgeeks.org/how-to-check-if-a-given-point-lies-inside-a-polygon/). (Beware as the code on this site is incorrect; the onLine function has some incorrect operators. A correct version of the code can be found [here](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/check_if_inside.cpp).)
-4. [changeAmbulancePoints](): changes all the points the ambulances can reach in 5 minutes to COVERED_BY_AMBULANCE (defined in [point_map.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/point_map.cpp)). For more information on how this function works click [here]().
+4. [changeAmbulancePoints](#change-ambulance-points): changes all the points the ambulances can reach in 5 minutes to COVERED_BY_AMBULANCE (defined in [point_map.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/point_map.cpp)). For more information on how this function works click [here](#change-ambulance-points).
 5. drone speed = 0 mph: Set the first drone speed to 0 mph.
 6. drone speed <= 200 mph: Whether or not we should stop testing drone speeds
 7. [changeDronePoints(drone speed)](): changes all the points the drones can reach in 5 minutes to COVERED_BY_DRONE or COVERED_BY_BOTH (defined in [point_map.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/point_map.cpp)). For more information on how this function works click [here]().
@@ -57,7 +57,7 @@ If you want to look at the code, the main function for this program is [here](ht
 # Algorithms
 This section covers 3 algorithms:
 * [Remove Concave Corners](#remove-concave-corners)
-* [Change Ambulance Points]()
+* [Change Ambulance Points](#change-ambulance-points)
 * [Change Drone Points]()
 
 
@@ -74,3 +74,11 @@ Here's a flowchart of this algorithm:
 
 ### Why do we even do this in the first place?
 If you take a look at some of the isochrones in [the RawData folder](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/RawData), you will see that the isochrone is super tight around roads. So if we are testing a point that is slightly off of the road, it might not be counted as being covered even though it should. This algorithm to remove all the inside corners from a polygon is a quick and dirty way of solving this problem. Better ways to solve this problem are listed [here](), however, they are a lot more difficult to code.
+
+
+## Change Ambulance Points
+This function tests each point in the point map to see if an ambulance can reach it within 5 minutes. It does this by testing if each point is inside of any of our convex isochrones (for more information about the convex isochrones read [here](#remove-concave-corners)). To determine which points are inside the isochrones and which points are not, we use [this algorithm](https://www.geeksforgeeks.org/how-to-check-if-a-given-point-lies-inside-a-polygon/). (Beware as the code on this site is incorrect; the onLine function has some incorrect operators. A correct version of the code can be found [here](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/check_if_inside.cpp).)
+
+Now when you have over half a million points in your point map, testing all of them to see if they are inside of each of the 500+ isochrones is going to be over 250 million tests. This is not feasible, so we have to do some optimizations.
+
+### Optimizing The Code: 
