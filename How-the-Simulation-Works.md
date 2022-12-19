@@ -59,7 +59,7 @@ This section covers 4 algorithms:
 * [Remove Concave Corners](#remove-concave-corners)
 * [Change Ambulance Points](#change-ambulance-points)
 * [Change Drone Points]()
-* [Optimizing the Code Creating a Bounding Box](#optimizing-the-code:-creating-a-bounding-box)
+* [Optimizing the Code: Creating a Bounding Box](#optimizing-the-code%3A-creating-a-bounding-box)
 
 
 ## Remove Concave Corners
