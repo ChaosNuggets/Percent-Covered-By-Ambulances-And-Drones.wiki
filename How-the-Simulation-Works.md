@@ -75,6 +75,7 @@ Here's a flowchart of this algorithm:
 ### Why do we even do this in the first place?
 If you take a look at some of the isochrones in [the RawData folder](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/RawData), you will see that the isochrone is super tight around roads. So if we are testing a point that is slightly off of the road, it might not be counted as being covered even though it should. This algorithm to remove all the inside corners from a polygon is a quick and dirty way of solving this problem. Better ways to solve this problem are listed [here](), however, they are a lot more difficult to code.
 
+If you want to look at the code, look for the 
 
 ## Change Ambulance Points
 This function tests each point in the point map to see if an ambulance can reach it within 5 minutes. It does this by testing if each point is inside of any of our convex isochrones (for more information about the convex isochrones read [here](#remove-concave-corners)). To determine which points are inside the isochrones and which points are not, we use [this algorithm](https://www.geeksforgeeks.org/how-to-check-if-a-given-point-lies-inside-a-polygon/). (Beware as the code on this site is incorrect; the onLine function has some incorrect operators. A correct version of the code can be found [here](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/check_if_inside.cpp).)
