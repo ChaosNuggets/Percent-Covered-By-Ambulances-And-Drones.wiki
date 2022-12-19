@@ -81,4 +81,9 @@ This function tests each point in the point map to see if an ambulance can reach
 
 Now when you have over half a million points in your point map, testing all of them to see if they are inside of each of the 500+ isochrones is going to be over 250 million tests. This is not feasible, so we have to do some optimizations.
 
-### Optimizing The Code: 
+### Optimizing the Code: Creating a Bounding Box
+Think about this: if a point is 100 miles away from a police station there is no reason to test if an ambulance or drone can reach it within 5 minutes. So if we test all the points in the point map for every police station we are making a lot of unnecessary calculations.
+
+The solution? Create a bounding box around our police station of reasonable size and only test the points inside of the bounding box. As opposed to a polygon, testing which points are inside of a box is easy since our point map is a 2D array. All we need to do is calculate the indexes of the leftmost side of the box, the rightmost side of the box, the highest side, and the lowest side. Then we can use two for loops to iterate from top to bottom, and left to right.
+
+To get the size of the bounding box, we calculate how far an ambulance or drone can travel if it's going in a straight line, at max speed, for 5 minutes. 
