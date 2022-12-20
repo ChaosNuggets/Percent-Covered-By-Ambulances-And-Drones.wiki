@@ -82,7 +82,7 @@ If you want to look at the code, look for the removeConcaveCorners function insi
 ## Change Ambulance Points
 This function tests each point in the point map to see if an ambulance can reach it within 5 minutes. It does this by testing if each point is inside of any of our convex isochrones (for more information about the convex isochrones read [here](#remove-concave-corners)). To determine which points are inside the isochrones and which points are not, we use [this algorithm](https://www.geeksforgeeks.org/how-to-check-if-a-given-point-lies-inside-a-polygon/). (Beware as the code on this site is incorrect; the onLine function has some incorrect operators. A correct version of the code can be found [here](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/check_if_inside.cpp).)
 
-Now when you have over half a million points in your point map, testing all of them to see if they are inside of each of the 500+ isochrones is going to be over 250 million tests. This is not feasible, so we have to do some optimizations in the form of creating a bounding box. You can read about that [here](#optimizing-the-code-creating-a-bounding-box).
+Now when you have over 2 million points in your point map, testing all of them to see if they are inside of each of the 500+ isochrones is going to be over a billion tests. This is not feasible, so we have to do some optimizations in the form of creating a bounding box. You can read about that [here](#optimizing-the-code-creating-a-bounding-box).
 
 Here's a flowchart of this algorithm:
 
