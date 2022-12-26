@@ -98,3 +98,6 @@ The solution? Create a bounding box around our police station of reasonable size
 
 To get the size of the bounding box, we calculate how far an ambulance or drone can travel if it's going in a straight line, at max speed, for 5 minutes. We set the max ambulance speed to 70mph since the highest speed limit in Indiana is 70mph. The max drone speed is just the same as the speed of which we are currently testing. Let's say that the distance turns out to be 5 miles. Then we know that the left side of the bounding box should be 5 miles west of the police station, the right side of the bounding box should be 5 miles east of the police station, the top of the bounding box should be 5 miles north of the police station, and the bottom of the bounding box should be 5 miles south of the police station.
 
+Here's a flowchart of this algorithm:
+
+<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/Flowcharts/calculate_bounding_box.png" alt="Calculate Bounding Box Flowchart" width="400"/>
