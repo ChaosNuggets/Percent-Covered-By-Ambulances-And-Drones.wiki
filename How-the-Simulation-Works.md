@@ -46,7 +46,7 @@ This program removes the concave corners from the isochrones in [the RawData fol
 
 Here's a flowchart of this program:
 
-<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/Flowcharts/clean_isochrones.png" alt="Clean Isochrones Flowchart" width="400"/>
+<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/Flowcharts/clean_isochrones.png" alt="Clean Isochrones Flowchart" width="300"/>
 
 If you want to know how the removeConcaveCorners algorithm works, click [here](#remove-concave-corners). If you're wondering why we even bother doing this, read [this](#why-do-we-even-do-this-in-the-first-place).
 
@@ -100,4 +100,4 @@ To get the size of the bounding box, we calculate how far an ambulance or drone 
 
 Here's a flowchart of this algorithm:
 
-<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/Flowcharts/calculate_bounding_box.png" alt="Calculate Bounding Box Flowchart" width="400"/>
+<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/Flowcharts/calculate_bounding_box.png" alt="Calculate Bounding Box Flowchart" width="300"/>
