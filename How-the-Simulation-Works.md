@@ -101,3 +101,5 @@ To get the size of the bounding box, we calculate how far an ambulance or drone 
 Here's a flowchart of this algorithm:
 
 <img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/Flowcharts/calculate_bounding_box.png" alt="Calculate Bounding Box Flowchart" width="300"/>
+
+If you want to look at the code, look for the calculateBoundingBox function inside of [calculate_bounding_box.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/calculate_bounding_box.cpp).
