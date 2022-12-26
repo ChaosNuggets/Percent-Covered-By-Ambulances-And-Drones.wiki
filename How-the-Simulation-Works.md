@@ -32,7 +32,7 @@ Let's go through all the processes one by one.
 4. [changeAmbulancePoints](#change-ambulance-points): changes all the points the ambulances can reach in 5 minutes to COVERED_BY_AMBULANCE (defined in [point_map.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/point_map.cpp)). For more information on how this function works click [here](#change-ambulance-points).
 5. drone speed = 0 mph: Set the first drone speed to 0 mph.
 6. drone speed <= 200 mph: Whether or not we should stop testing drone speeds
-7. [changeDronePoints(drone speed)](): changes all the points the drones can reach in 5 minutes to COVERED_BY_DRONE or COVERED_BY_BOTH (defined in [point_map.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/point_map.cpp)). For more information on how this function works click [here]().
+7. [changeDronePoints(drone speed)](#change-drone-points): changes all the points the drones can reach in 5 minutes to COVERED_BY_DRONE or COVERED_BY_BOTH (defined in [point_map.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/point_map.cpp)). For more information on how this function works click [here](#change-drone-points).
 8. calculateCoverage: calculates the percentage of points covered by either ambulances or drones. It does this by looking at the point map, adding the number of points that equal COVERED_BY_AMBULANCE or COVERED_BY_DRONE or COVERED_BY_BOTH, and diving that number by the total number of points.
 9. printCoverage: prints the percent covered
 10. savePoints: saves each coordinate in the point map to a csv file in [the Points folder](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/Points). The name of each file is just the current drone speed we are testing in mph.
@@ -58,7 +58,7 @@ If you want to look at the code, the main function for this program is [here](ht
 This section covers 4 algorithms:
 * [Remove Concave Corners](#remove-concave-corners)
 * [Change Ambulance Points](#change-ambulance-points)
-* [Change Drone Points]()
+* [Change Drone Points](#change-drone-points)
 * [Optimizing the Code: Creating a Bounding Box](#optimizing-the-code-creating-a-bounding-box)
 
 
@@ -89,6 +89,10 @@ Here's a flowchart of this algorithm:
 <img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/Flowcharts/change_ambulance_points.png" alt="Change Ambulance Points Flowchart" width="600"/>
 
 If you want to look at the code, look for the changeAmbulancePoints function inside of [calculate_coverage.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/calculate_coverage.cpp).
+
+
+## Change Drone Points
+
 
 
 ## Optimizing the Code: Creating a Bounding Box
