@@ -94,9 +94,13 @@ If you want to look at the code, look for the changeAmbulancePoints function ins
 ## Change Drone Points
 This function tests each point in the point map to see if a drone can reach it within 5 minutes, given the drone's speed. With a time and a speed, we can easily calculate the maximum distance a drone can go using the formula `distance = speed * time` (after converting units of course). We can then use the [Haversine formula](https://www.geeksforgeeks.org/program-distance-two-points-earth/) to get the distance between the police station and a point on the point map. If the distance is less than or equal to the maximum distance that the drone can travel, that point can be marked as covered. Repeat for all points in the point map to see which points are covered by that one drone. Repeat for each police station to see which points are covered in all of Indiana.
 
+Now when you have over 2 million points in your point map, testing all of them to see if they are reachable from 500+ police stations is going to be over a billion tests. This is not feasible, so we have to do some optimizations in the form of creating a bounding box. You can read about that [here](#optimizing-the-code-creating-a-bounding-box).
+
 Here's a flowchart of this algorithm:
 
 <img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/Flowcharts/change_drone_points.png" alt="Change Drone Points Flowchart" width="800"/>
+
+If you want to look at the code, look for the changeDronePoints function inside of [calculate_coverage.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/calculate_coverage.cpp).
 
 
 ## Optimizing the Code: Creating a Bounding Box
