@@ -92,7 +92,7 @@ If you want to look at the code, look for the changeAmbulancePoints function ins
 
 
 ## Change Drone Points
-This function tests each point in the point map to see if a drone can reach it within 5 minutes, given the drone's speed. With a time and a speed, we can easily calculate the maximum distance a drone can go with the formula distance = speed * time (after converting units of course). It uses the [Haversine formula](https://www.geeksforgeeks.org/program-distance-two-points-earth/) 
+This function tests each point in the point map to see if a drone can reach it within 5 minutes, given the drone's speed. With a time and a speed, we can easily calculate the maximum distance a drone can go using the formula `distance = speed * time` (after converting units of course). It uses the [Haversine formula](https://www.geeksforgeeks.org/program-distance-two-points-earth/) 
 
 
 ## Optimizing the Code: Creating a Bounding Box
