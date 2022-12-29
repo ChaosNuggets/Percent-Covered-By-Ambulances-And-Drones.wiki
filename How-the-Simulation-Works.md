@@ -46,8 +46,9 @@ In addition to this, there are two unused functions in the code:
    * 'O' representing points that are not covered
    * '.' representing points covered by an ambulance
    * ',' representing points covered by a drone
-   * ';' representing points covered by both ambulances and drones  
-An example of what the printPointMap function prints can be found [here]().
+   * ';' representing points covered by both ambulances and drones
+
+  An example of what the printPointMap function prints can be found [here]().
 
 If you want to look at the code, the main function for this program is [here](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/calculate_coverage.cpp).
 
