@@ -35,8 +35,16 @@ Let's go through all the processes one by one.
 7. [changeDronePoints(drone speed)](#change-drone-points): changes all the points the drones can reach in 5 minutes to COVERED_BY_DRONE or COVERED_BY_BOTH (defined in [point_map.cpp](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/Include/point_map.cpp)). For more information on how this function works click [here](#change-drone-points).
 8. calculateCoverage: calculates the percentage of points covered by either ambulances or drones. It does this by looking at the point map, adding the number of points that equal COVERED_BY_AMBULANCE or COVERED_BY_DRONE or COVERED_BY_BOTH, and diving that number by the total number of points.
 9. printCoverage: prints the percent covered
-10. savePoints: saves each coordinate in the point map to a csv file in [the Points folder](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/Points). The name of each file is just the current drone speed we are testing in mph.
-11. drone speed += 5 mph: increments the drone speed by 5 mph.
+10. drone speed += 5 mph: increments the drone speed by 5 mph.
+
+In addition to this, there are also two unused functions in the code:
+* savePoints: saves each coordinate in the point map to a csv file in [the Points folder](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/Points). The name of each file is just the current drone speed we are testing in mph.
+* printPointMap: prints the point map to the console, with:
+   * blank spaces representing the region outside Indiana
+   * 'O' representing points that are not covered
+   * '.' representing points covered by an ambulance
+   * ',' representing points covered by a drone
+   * ';' representing points covered by both ambulances and drones
 
 If you want to look at the code, the main function for this program is [here](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/calculate_coverage.cpp).
 
