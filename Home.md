@@ -7,4 +7,4 @@ This goes into the nitty gritty of how the simulation works. For a high-level ov
 2. [Results](#result)
 3. [Usage](#usage)
 4. [Flaws](#flaws)
-5. [Tools I Used](#tools-i-used)
+5. [Tools Used](#tools-used)
