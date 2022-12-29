@@ -38,7 +38,7 @@ Let's go through all the processes one by one.
 10. drone speed += 5 mph: increments the drone speed by 5 mph.
 
 ### Unused functions
-In addition to this, there are also two unused functions in the code:
+In addition to this, there are two unused functions in the code:
 
 * savePoints: saves each coordinate in the point map to a csv file in [the Points folder](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/Points). The name of each file is just the current drone speed we are testing in mph.
 * printPointMap: prints the point map to the console, with:
