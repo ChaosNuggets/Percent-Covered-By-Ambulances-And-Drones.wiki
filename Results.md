@@ -45,8 +45,11 @@ Here are the results with points spaced 0.1 miles apart (3,648,916 total points)
 |200              |99.94982%      |
 
 Graph going from 0-100mph:
-<
+<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/Results/0-100mph_graph.png" alt="0 to 100 mph graph" width="600"/>
 
-Alternatively, a google sheet with the results and the graphs can be found [here](https://docs.google.com/spreadsheets/d/1J-o6XM3eHwT_yFE3fLCoplEnLnVJNQfRHf6BFYmB7KM/edit?usp=sharing). These percentages were calculated using a point map with points 0.1 miles apart.
+Graph going from 0-200mph:
+<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/Results/0-200mph_graph.png" alt="0 to 200 mph graph" width="600"/>
+
+Alternatively, here is a google sheet with the results and the graphs: https://docs.google.com/spreadsheets/d/1J-o6XM3eHwT_yFE3fLCoplEnLnVJNQfRHf6BFYmB7KM/edit?usp=sharing.
 
 Note that since this is a **land**-based calculation, this does not accurately reflect the percentage of **people** covered by various drone speeds. It is especially inaccurate in measuring percentage of people covered since police stations are usually centered around more heavily populated areas.
