@@ -69,4 +69,4 @@ What each character corresponds to:
 * ',' - points covered by a drone
 * ';' - points covered by both ambulances and drones
 
-<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/indiana_point_map.png" alt="Indiana point map" width="600"/>
+<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/indiana_point_map.png" alt="Indiana point map" width="800"/>
