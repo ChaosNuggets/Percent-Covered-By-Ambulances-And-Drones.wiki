@@ -54,4 +54,4 @@ Graph going from 0-200mph:
 
 Alternatively, here is a google sheet with the results and the graphs: https://docs.google.com/spreadsheets/d/1J-o6XM3eHwT_yFE3fLCoplEnLnVJNQfRHf6BFYmB7KM/edit?usp=sharing.
 
-Note that since this is a **land**-based calculation, this does not accurately reflect the percentage of **people** covered by various drone speeds. It is especially inaccurate in measuring this since police stations are usually centered around more heavily populated areas.
+Note that since this is a **land**-based calculation, this does not accurately reflect the percentage of **people** covered by various drone speeds. It is especially inaccurate in measuring this since police stations are usually centered around more heavily populated areas. If you wanted to make it more accurate in measuring this, you could do something like [testing the number of buildings covered]().
