@@ -60,6 +60,6 @@ Note that since this is a **land**-based calculation, this does not accurately r
 
 # Images
 
-What the point map looks like (points spaced 1 mile apart and drone speed 25mph):
+This is what the point map looks like. It looks very tall because the characters are rectangles as opposed to squares. The points are spaced 1 mile apart and the drone speed is 25mph.
 
 <img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/indiana_point_map.png" alt="Indiana point map" width="600"/>
