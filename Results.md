@@ -1,0 +1,3 @@
+A google sheet with drone speed vs. percent covered by ambulances can be found [here](https://docs.google.com/spreadsheets/d/1J-o6XM3eHwT_yFE3fLCoplEnLnVJNQfRHf6BFYmB7KM/edit?usp=sharing). These percentages were calculated using a point map with points 0.1 miles apart.
+
+Note that since this is a **land**-based calculation, this does not accurately reflect the percentage of **people** covered by various drone speeds. It is especially not accurate in measuring people since police stations are usually centered around more heavily populated areas.
