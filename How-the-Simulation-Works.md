@@ -41,14 +41,7 @@ Let's go through all the processes one by one.
 In addition to this, there are two unused functions in the code:
 
 * savePoints: saves each coordinate in the point map to a csv file in [the Points folder](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/Points). The name of each file is just the current drone speed we are testing in mph.
-* printPointMap: prints the point map to the console, with:
-   * blank spaces representing the region outside Indiana
-   * 'O' representing points that are not covered
-   * '.' representing points covered by an ambulance
-   * ',' representing points covered by a drone
-   * ';' representing points covered by both ambulances and drones
-
-  An example of what the printPointMap function prints can be found [here]().
+* printPointMap: prints the point map to the console. An example of what the printPointMap function prints can be found [here](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/wiki/Results#images).
 
 If you want to look at the code, the main function for this program is [here](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Code/calculate_coverage.cpp).
 
