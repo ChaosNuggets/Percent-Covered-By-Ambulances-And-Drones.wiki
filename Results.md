@@ -1,4 +1,4 @@
-Here are the results:
+Here are the results with points spaced 0.1 miles apart (3,648,916 total points):
 
 |Drone Speed (mph)|Percent Covered|
 |-----------------|---------------|
