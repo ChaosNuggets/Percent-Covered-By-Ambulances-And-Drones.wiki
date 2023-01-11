@@ -73,4 +73,4 @@ What each character corresponds to:
 
 Here's an image created in Matlab using the [35 mph result](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Points/35mph.csv) in the [points folder](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/Points).
 
-<img src="hhttps://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/indiana_matlab.png" alt="Indiana matlab image" width="1000"/>
+<img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/indiana_matlab.png" alt="Indiana matlab image" width="1000"/>
