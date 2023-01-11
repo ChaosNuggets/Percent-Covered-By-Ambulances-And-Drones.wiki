@@ -71,6 +71,6 @@ What each character corresponds to:
 
 <img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/indiana_point_map.png" alt="Indiana point map" width="1000"/>
 
-Here's an image created in Matlab using the [35 mph result](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Points/35mph.csv) in the [points folder](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/Points). Note that this used the old Indiana border so it's kind of wack on the south.
+Here's an image created in Matlab using the [35 mph result](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/PercentCoveredByAmbulancesAndDrones/Points/35mph.csv) in the [points folder](https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/tree/master/PercentCoveredByAmbulancesAndDrones/Points). Note that this used the old Indiana border so it's kind of wack on the south side.
 
 <img src="https://github.com/ChaosNuggets/Percent-Covered-By-Ambulances-And-Drones/blob/master/DocumentationMedia/indiana_matlab.png" alt="Indiana matlab image" width="1000"/>
